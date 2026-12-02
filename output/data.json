@@ -61357,7 +61357,9 @@
       "Name": "おねがいテレパシー",
       "AipriCount": 2,
       "SingerIds": [
-        26
+        26,
+        29,
+        31
       ]
     },
     {
@@ -75376,6 +75378,62 @@
       "Image2Url": "https://aipri.jp/card/img/oa4/OA4M-006_U.webp"
     },
     {
+      "Id": 9201029,
+      "ChapterId": "oa5",
+      "SealId": "OA5-004P",
+      "Coordinate": "きせきのプリズムバズリウム",
+      "CharacterId": 32,
+      "Variant": "パラレル"
+    },
+    {
+      "Id": 9201030,
+      "ChapterId": "oa5",
+      "SealId": "OA5-005P",
+      "Coordinate": "きせきのプリズムバズリウム",
+      "CharacterId": 32,
+      "Variant": "パラレル"
+    },
+    {
+      "Id": 9201031,
+      "ChapterId": "oa5",
+      "SealId": "OA5-007P",
+      "Coordinate": "ロイヤルフェザー",
+      "CharacterId": 32,
+      "Variant": "パラレル"
+    },
+    {
+      "Id": 9201032,
+      "ChapterId": "oa5",
+      "SealId": "OA5-012P",
+      "Coordinate": "ハッピーサーカス",
+      "CharacterId": 29,
+      "Variant": "パラレル"
+    },
+    {
+      "Id": 9201033,
+      "ChapterId": "oa5",
+      "SealId": "OA5-014P",
+      "Coordinate": "ふわもこパンダ",
+      "CharacterId": 26,
+      "Variant": "パラレル"
+    },
+    {
+      "Id": 9201034,
+      "ChapterId": "oa5",
+      "SealId": "OA5-017P",
+      "Coordinate": "アイプリだいすきナンバーワン！",
+      "CharacterId": 26,
+      "Variant": "パラレル"
+    },
+    {
+      "Id": 9201035,
+      "ChapterId": "oa5",
+      "SealId": "OA5-019P",
+      "Coordinate": "ミラクルダイヤモンドブルー",
+      "CharacterId": 27,
+      "Variant": "パラレル"
+    },
+    {
       "Id": 1474,
       "ChapterId": "oa5",
       "SealId": "OA5-001",
@@ -75421,6 +75479,7 @@
       "SealId": "OA5-005",
       "Coordinate": "きせきのプリズムバズリウム",
       "CharacterId": 32,
+      "SongId": 95,
       "Image1Url": "https://aipri.jp/card/img/oa5/OA5-005_O.webp",
       "Image2Url": "https://aipri.jp/card/img/oa5/OA5-005_U.webp"
     },
@@ -75568,6 +75627,7 @@
       "SealId": "OA5-020",
       "Coordinate": "ミラクルダイヤモンドブルー",
       "CharacterId": 27,
+      "SongId": 95,
       "Image1Url": "https://aipri.jp/card/img/oa5/OA5-020_O.webp",
       "Image2Url": "https://aipri.jp/card/img/oa5/OA5-020_U.webp"
     },
