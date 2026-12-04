@@ -56764,8 +56764,7 @@
       "Id": 911368,
       "CoordinateId": 9901098,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911369,
@@ -56789,8 +56788,7 @@
       "Id": 911372,
       "CoordinateId": 9901099,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911373,
@@ -56814,8 +56812,7 @@
       "Id": 911376,
       "CoordinateId": 9901100,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911377,
@@ -56839,8 +56836,7 @@
       "Id": 911380,
       "CoordinateId": 9901101,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911381,
@@ -56864,8 +56860,7 @@
       "Id": 911384,
       "CoordinateId": 9901102,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911385,
@@ -56889,8 +56884,7 @@
       "Id": 911388,
       "CoordinateId": 9901103,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911389,
@@ -56914,8 +56908,7 @@
       "Id": 911392,
       "CoordinateId": 9901104,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911393,
@@ -56939,8 +56932,7 @@
       "Id": 911396,
       "CoordinateId": 9901105,
       "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
+      "ImageUrl": "_generic-2.png"
     },
     {
       "Id": 911397,
@@ -61385,6 +61377,7 @@
         28,
         29,
         31,
+        32,
         33
       ]
     },
