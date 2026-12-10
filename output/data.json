@@ -18159,6 +18159,32 @@
       "LinkedItemIds": []
     },
     {
+      "Id": 1302,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "レインボーユニコーンパープル",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-150.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-150_thumb.webp",
+      "Group": "プレミアムライブ フォーチュセレクション",
+      "Kind": "プレミアムライブ フォーチュセレクション",
+      "Start": "2026-12-17",
+      "End": "2027-01-06",
+      "LinkedItemIds": []
+    },
+    {
+      "Id": 1303,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "シンデレラプリンセスネイビー",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-154.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-154_thumb.webp",
+      "Group": "プレミアムライブ フォーチュセレクション",
+      "Kind": "プレミアムライブ フォーチュセレクション",
+      "Start": "2026-12-17",
+      "End": "2027-01-06",
+      "LinkedItemIds": []
+    },
+    {
       "Id": 1281,
       "ChapterId": "oa5",
       "Star": 4,
@@ -48903,6 +48929,63 @@
       "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33844.webp"
     },
     {
+      "Id": 33938,
+      "CoordinateId": 1302,
+      "SealId": "OA5-150",
+      "CategoryId": 1,
+      "Point": 390,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33938.webp"
+    },
+    {
+      "Id": 33939,
+      "CoordinateId": 1302,
+      "SealId": "OA5-151",
+      "CategoryId": 3,
+      "Point": 390,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33939.webp",
+      "IsSet": true
+    },
+    {
+      "Id": 33940,
+      "CoordinateId": 1302,
+      "SealId": "OA5-152",
+      "CategoryId": 4,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33940.webp"
+    },
+    {
+      "Id": 33941,
+      "CoordinateId": 1302,
+      "SealId": "OA5-153",
+      "CategoryId": 5,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33941.webp"
+    },
+    {
+      "Id": 33942,
+      "CoordinateId": 1303,
+      "SealId": "OA5-154",
+      "CategoryId": 2,
+      "Point": 780,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33942.webp"
+    },
+    {
+      "Id": 33943,
+      "CoordinateId": 1303,
+      "SealId": "OA5-155",
+      "CategoryId": 4,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33943.webp"
+    },
+    {
+      "Id": 33944,
+      "CoordinateId": 1303,
+      "SealId": "OA5-156",
+      "CategoryId": 5,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33944.webp"
+    },
+    {
       "Id": 33981,
       "CoordinateId": 1281,
       "SealId": "OA5-193",
@@ -60433,6 +60516,27 @@
       "Name": "きせき",
       "Description": "おねがい5だん",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Jewel_0007.webp"
+    },
+    {
+      "Id": 483,
+      "CategoryId": 4,
+      "Name": "もふもふガーリー",
+      "Description": "プレミアムライブ",
+      "ImageUrl": "https://aipri.jp/verse/parts/img/Fronthair_0031.webp"
+    },
+    {
+      "Id": 484,
+      "CategoryId": 9,
+      "Name": "フォーチュだいすきデコ",
+      "Description": "おねがい5だんマイキャラライブ",
+      "ImageUrl": "https://aipri.jp/verse/parts/img/Decoration_0069.webp"
+    },
+    {
+      "Id": 485,
+      "CategoryId": 10,
+      "Name": "ツインスターブルー",
+      "Description": "おねがい5だんマイキャラライブ",
+      "ImageUrl": "https://aipri.jp/verse/parts/img/Make_0057.webp"
     }
   ],
   "HimitsuChapters": [

@@ -1570,7 +1570,7 @@ SealId	1474	oa5		OA5-001	ピュアパレードバズリウム	あおい		トキ�
 SealId	1475	oa5		OA5-002	スマイルパレードバズリウム	ぐみ		かなえてキセキのエール！						
 SealId	1476	oa5		OA5-003	スマイルパレードバズリウム	ナナ		あっぱれアイプリおんど						
 SealId	1477	oa5		OA5-004	きせきのプリズムバズリウム	フォーチュ		Fortune Star						
-SealId	1478	oa5		OA5-005	きせきのプリズムバズリウム	フォーチュ								
+SealId	1478	oa5		OA5-005	きせきのプリズムバズリウム	フォーチュ		おねがいテレパシー						
 SealId	1479	oa5		OA5-006	きせきのプリズムバズリウム	フォーチュ		アイプリMyDream						
 SealId	1480	oa5		OA5-007	ロイヤルフェザー	フォーチュ		Fortune Star						
 SealId	1481	oa5		OA5-008	ゴージャスクリスマスレッド	ナナ		TOP POWER（ナナ・エマ）						
@@ -1585,7 +1585,7 @@ SealId	1489	oa5		OA5-016	レインボーユニコーン	フォーチュ		Fortune
 SealId	1490	oa5		OA5-017	アイプリだいすきナンバーワン！	いのり		アイプリだいすきNo.1！						
 SealId	1491	oa5		OA5-018	アイプリだいすきナンバーワン！	あおい		アイプリだいすきNo.1！						
 SealId	1492	oa5		OA5-019	ミラクルダイヤモンドブルー	いのり								
-SealId	1493	oa5		OA5-020	ミラクルダイヤモンドブルー	あおい								
+SealId	1493	oa5		OA5-020	ミラクルダイヤモンドブルー	あおい		おねがいテレパシー						
 SealId	1494	oa5		OA5-021	スイートいちごグリーン	おりびあ								
 SealId	1495	oa5		OA5-022	トレジャーパイレーツ	ナナ		TOP POWER（ナナ・エマ）						
 SealId	1496	oa5		OA5-023	トレジャーパイレーツグリーン	エマ		かなえてキセキのエール！						
@@ -1626,6 +1626,28 @@ SealId	1530	oa5		OA5-053	フローラルパターン	おりびあ		アイプリ�
 SealId	1531	oa5		OA5-054	クラシックラビットブルー	ナナ		勇気のはばたきサイン（おりびあ・ナナ）						
 SealId	1532	oa5		OA5-055	プチパールベージュ	エマ		ネガイ・スペシャリスト						
 SealId	1533	oa5		OA5-056	ウィンターファー	フォーチュ		かなえてキセキのエール！						
+SealId	1534	gumi		OG4-001	ダイヤチェックアイドルピンク	いのり		かなえてキセキのエール！						
+SealId	1535	gumi		OG4-002	ダイヤチェックアイドルピンク	あおい		ブルーパレード						
+SealId	1536	gumi		OG4-003	ダイヤチェックアイドルピンク	エマ		ネガイ・スペシャリスト						
+SealId	1537	gumi		OG4-005	じょうねつゴシックバズリウムクリアブルー	ナナ		TOP POWER						
+SealId	1538	gumi		OG4-006	クレッセントムーンノーブルグリーン	エマ								
+SealId	1539	gumi		OG4-007	クレッセントムーンノーブルグリーン	いのり		アイプリMyDream						
+SealId	1540	gumi		OG4-008	クレッセントムーンノーブルグリーン	おりびあ		おねがいアイプリ！						
+SealId	1541	gumi		OG4-009	スターバンドガール	あおい		なかよしParty!						
+SealId	1542	gumi		OG4-010	スターバンドガール	ナナ		かなえてキセキのエール！						
+SealId	1543	gumi		OG4-011	メルヘンカルーセル	いのり		放課後のおねがい！						
+SealId	1544	gumi		OG4-012	メルヘンカルーセル	エマ								
+SealId	1545	gumi		OG4-013	クリスマスベル	ぐみ		ポップにいこ～ん！						
+SealId	1546	gumi		OG4-014	クリスマスベル	おりびあ		フレフレベストフレンズ（ぐみ・おりびあ）						
+SealId	1547	millefeui		OTOY-035	ウィンターファンタジースノー	フォーチュ								
+SealId	1548	millefeui		OTOY-036	ウィンターファンタジーフラワー	エマ								
+SealId	1549	millefeui		OTOY-037	ポップンマシュマロいちごチョコ	いのり		ポップにいこ～ん！						
+SealId	1550	millefeui		OTOY-038	エンジェルスポーツイエロー	あおい		ブルーパレード						
+SealId	1551	millefeui		OTOY-039	イースターフリルグリーン	ぐみ		かなえてキセキのエール！						
+SealId	1552	millefeui		OTOY-040	クラシックライブラリークール	おりびあ		勇気のはばたきサイン（おりびあ・ナナ）						
+SealId	1553	millefeui		OTOY-041	わくわくベーカリーレッド	ナナ		TOP POWER（ナナ・エマ）						
+SealId	1554	millefeui		OTOY-042	たなばたおねがいパステル	フォーチュ		あっぱれアイプリおんど						
+SealId	1555	special		OP-151	ゴージャスクリスマスネイビー	フォーチュ		Fortune Star						
 SealId	9200026	millefeui		TOY-042	おとぎばなしかぐやひめ	つむぎ		We're The World	4	860		クリスタルバース		
 SealId	9200027	millefeui		TOY-043	おとぎばなしシンデレラピンク	ひまり		We're The World	4	860		クリスタルバース		
 SealId	9200028	millefeui		TOY-044	おとぎばなしあかずきんブルー	みつき		We're The World	4	860		クリスタルバース	Cards/M3-003.jpg	
