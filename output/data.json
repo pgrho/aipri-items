@@ -21239,7 +21239,7 @@
     {
       "Id": 9901095,
       "ChapterId": "special",
-      "Name": "ダイヤチェックアイドルシークレット",
+      "Name": "ダイヤチェックアイドルブルー",
       "Group": "アイプリカード コレクショングミvol.4",
       "HasChance": true,
       "LinkedItemIds": []
@@ -77824,7 +77824,8 @@
       "Id": 9201028,
       "ChapterId": "gumi",
       "SealId": "OG4-004",
-      "Coordinate": "ダイヤチェックアイドルシークレット",
+      "Coordinate": "ダイヤチェックアイドルブルー",
+      "CharacterId": 32,
       "Star": 4,
       "IsChance": true
     },
