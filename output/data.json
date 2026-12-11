@@ -56790,15 +56790,8 @@
     {
       "Id": 911359,
       "CoordinateId": 9901096,
-      "CategoryId": 1,
+      "CategoryId": 2,
       "ImageUrl": "_generic-1.png"
-    },
-    {
-      "Id": 911360,
-      "CoordinateId": 9901096,
-      "CategoryId": 3,
-      "ImageUrl": "_generic-2.png",
-      "IsSet": true
     },
     {
       "Id": 911361,
