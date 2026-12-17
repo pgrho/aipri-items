@@ -18289,6 +18289,58 @@
       "LinkedItemIds": []
     },
     {
+      "Id": 1304,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "ひみつのアニマルバズリウムプードル",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-137.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-137_thumb.webp",
+      "Group": "ひまりとみつきのだいすきガチャ",
+      "Kind": "ひまりとみつきのだいすきガチャ",
+      "Start": "2026-12-24",
+      "End": "2027-02-03",
+      "LinkedItemIds": []
+    },
+    {
+      "Id": 1305,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "ひみつのフラワーバズリウムコスモス",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-140.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-140_thumb.webp",
+      "Group": "ひまりとみつきのだいすきガチャ",
+      "Kind": "ひまりとみつきのだいすきガチャ",
+      "Start": "2026-12-24",
+      "End": "2027-02-03",
+      "LinkedItemIds": []
+    },
+    {
+      "Id": 1306,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "おとぎばなしアラビアンナイトポッピンドリーミン",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-143.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-143_thumb.webp",
+      "Group": "ひまりとみつきのだいすきガチャ",
+      "Kind": "ひまりとみつきのだいすきガチャ",
+      "Start": "2026-12-24",
+      "End": "2027-02-03",
+      "LinkedItemIds": []
+    },
+    {
+      "Id": 1307,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "エターナルアイプリナンバーワン",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-147.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-147_thumb.webp",
+      "Group": "ひまりとみつきのだいすきガチャ",
+      "Kind": "ひまりとみつきのだいすきガチャ",
+      "Start": "2026-12-24",
+      "End": "2027-02-03",
+      "LinkedItemIds": []
+    },
+    {
       "Id": 1289,
       "ChapterId": "oa5",
       "Star": 4,
@@ -49242,6 +49294,111 @@
       "Point": 400,
       "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33867.webp",
       "IsSet": true
+    },
+    {
+      "Id": 33995,
+      "CoordinateId": 1304,
+      "SealId": "OA5-137",
+      "CategoryId": 2,
+      "Point": 780,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33995.webp"
+    },
+    {
+      "Id": 33996,
+      "CoordinateId": 1304,
+      "SealId": "OA5-138",
+      "CategoryId": 4,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33996.webp"
+    },
+    {
+      "Id": 33997,
+      "CoordinateId": 1304,
+      "SealId": "OA5-139",
+      "CategoryId": 5,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33997.webp"
+    },
+    {
+      "Id": 33998,
+      "CoordinateId": 1305,
+      "SealId": "OA5-140",
+      "CategoryId": 2,
+      "Point": 800,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33998.webp"
+    },
+    {
+      "Id": 33999,
+      "CoordinateId": 1305,
+      "SealId": "OA5-141",
+      "CategoryId": 4,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33999.webp"
+    },
+    {
+      "Id": 34000,
+      "CoordinateId": 1305,
+      "SealId": "OA5-142",
+      "CategoryId": 5,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34000.webp"
+    },
+    {
+      "Id": 34001,
+      "CoordinateId": 1306,
+      "SealId": "OA5-143",
+      "CategoryId": 1,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34001.webp"
+    },
+    {
+      "Id": 34002,
+      "CoordinateId": 1306,
+      "SealId": "OA5-144",
+      "CategoryId": 3,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34002.webp",
+      "IsSet": true
+    },
+    {
+      "Id": 34003,
+      "CoordinateId": 1306,
+      "SealId": "OA5-145",
+      "CategoryId": 4,
+      "Point": 390,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34003.webp"
+    },
+    {
+      "Id": 34004,
+      "CoordinateId": 1306,
+      "SealId": "OA5-146",
+      "CategoryId": 5,
+      "Point": 390,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34004.webp"
+    },
+    {
+      "Id": 34005,
+      "CoordinateId": 1307,
+      "SealId": "OA5-147",
+      "CategoryId": 2,
+      "Point": 790,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34005.webp"
+    },
+    {
+      "Id": 34006,
+      "CoordinateId": 1307,
+      "SealId": "OA5-148",
+      "CategoryId": 4,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34006.webp"
+    },
+    {
+      "Id": 34007,
+      "CoordinateId": 1307,
+      "SealId": "OA5-149",
+      "CategoryId": 5,
+      "Point": 370,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34007.webp"
     },
     {
       "Id": 33914,
