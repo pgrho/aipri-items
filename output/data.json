@@ -18530,6 +18530,32 @@
       "LinkedItemIds": []
     },
     {
+      "Id": 1308,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "トキメキトゥインクルパープル",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-wgetcp01.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-wgetcp01_thumb.webp",
+      "Group": "アイプリバースダブルゲットキャンペーン",
+      "Kind": "アイプリバースダブルゲットキャンペーン",
+      "Start": "2026-12-24",
+      "End": "2027-01-13",
+      "LinkedItemIds": []
+    },
+    {
+      "Id": 1309,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "エプロンブーケレトロ",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-wgetcp02.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-wgetcp02_thumb.webp",
+      "Group": "アイプリバースダブルゲットキャンペーン",
+      "Kind": "アイプリバースダブルゲットキャンペーン",
+      "Start": "2027-01-14",
+      "End": "2027-02-03",
+      "LinkedItemIds": []
+    },
+    {
       "Id": 9901106,
       "ChapterId": "oa5",
       "Name": "きせきのプリズムバズリウムレッド",
@@ -21390,6 +21416,13 @@
       "ChapterId": "special",
       "Name": "ゴージャスクリスマストゥインクル",
       "Group": "バズリウムカフェ",
+      "LinkedItemIds": []
+    },
+    {
+      "Id": 9901113,
+      "ChapterId": "special",
+      "Name": "ピュアパレードバズリウムピンク",
+      "Group": "モーリーファンタジー",
       "LinkedItemIds": []
     }
   ],
@@ -49664,6 +49697,48 @@
       "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33972.webp"
     },
     {
+      "Id": 41588,
+      "CoordinateId": 1308,
+      "CategoryId": 2,
+      "Point": 770,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID41588.webp"
+    },
+    {
+      "Id": 41589,
+      "CoordinateId": 1308,
+      "CategoryId": 4,
+      "Point": 390,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID41589.webp"
+    },
+    {
+      "Id": 41590,
+      "CoordinateId": 1308,
+      "CategoryId": 5,
+      "Point": 370,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID41590.webp"
+    },
+    {
+      "Id": 41591,
+      "CoordinateId": 1309,
+      "CategoryId": 2,
+      "Point": 770,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID41591.webp"
+    },
+    {
+      "Id": 41592,
+      "CoordinateId": 1309,
+      "CategoryId": 4,
+      "Point": 370,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID41592.webp"
+    },
+    {
+      "Id": 41593,
+      "CoordinateId": 1309,
+      "CategoryId": 5,
+      "Point": 390,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID41593.webp"
+    },
+    {
       "Id": 911399,
       "CoordinateId": 9901106,
       "CategoryId": 2,
@@ -57255,6 +57330,24 @@
     {
       "Id": 911422,
       "CoordinateId": 9901112,
+      "CategoryId": 5,
+      "ImageUrl": "_generic-4.png"
+    },
+    {
+      "Id": 911423,
+      "CoordinateId": 9901113,
+      "CategoryId": 2,
+      "ImageUrl": "_generic-1.png"
+    },
+    {
+      "Id": 911425,
+      "CoordinateId": 9901113,
+      "CategoryId": 4,
+      "ImageUrl": "_generic-3.png"
+    },
+    {
+      "Id": 911426,
+      "CoordinateId": 9901113,
       "CategoryId": 5,
       "ImageUrl": "_generic-4.png"
     }
@@ -81047,6 +81140,135 @@
       "SongId": 1,
       "Point": 680,
       "Image1Url": "https://aipri.jp/himitsu/card/img/special/TOY-000_O.webp"
+    },
+    {
+      "Id": 1556,
+      "ChapterId": "special",
+      "SealId": "OP-164",
+      "Coordinate": "アイプリきぼう",
+      "CharacterId": 30,
+      "SongId": 91,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-164_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-164_U.webp"
+    },
+    {
+      "Id": 1557,
+      "ChapterId": "special",
+      "SealId": "OP-163",
+      "Coordinate": "アイプリじょうねつ",
+      "CharacterId": 31,
+      "SongId": 87,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-163_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-163_U.webp"
+    },
+    {
+      "Id": 1558,
+      "ChapterId": "special",
+      "SealId": "OP-162",
+      "Coordinate": "アイプリゆうき",
+      "CharacterId": 29,
+      "SongId": 86,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-162_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-162_U.webp"
+    },
+    {
+      "Id": 1559,
+      "ChapterId": "special",
+      "SealId": "OP-161",
+      "Coordinate": "アイプリゆうじょう",
+      "CharacterId": 28,
+      "SongId": 81,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-161_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-161_U.webp"
+    },
+    {
+      "Id": 1560,
+      "ChapterId": "special",
+      "SealId": "OP-160",
+      "Coordinate": "アイプリゆめゆめ",
+      "CharacterId": 27,
+      "SongId": 91,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-160_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-160_U.webp"
+    },
+    {
+      "Id": 1561,
+      "ChapterId": "special",
+      "SealId": "OP-159",
+      "Coordinate": "アイプリすきすき",
+      "CharacterId": 26,
+      "SongId": 90,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-159_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-159_U.webp"
+    },
+    {
+      "Id": 1562,
+      "ChapterId": "special",
+      "SealId": "OP-152",
+      "Coordinate": "ゴージャスクリスマストゥインクル",
+      "CharacterId": 26,
+      "SongId": 90,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-152_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-152_U.webp"
+    },
+    {
+      "Id": 1563,
+      "ChapterId": "special",
+      "SealId": "OP-128",
+      "Coordinate": "ピュアハートバズリウムピンク",
+      "CharacterId": 26,
+      "SongId": 75,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-128_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-128_U.webp"
+    },
+    {
+      "Id": 1564,
+      "ChapterId": "special",
+      "SealId": "OTOY-034",
+      "Coordinate": "ゆめゆめスターバズリウム",
+      "CharacterId": 27,
+      "SongId": 80,
+      "Image1Url": "https://aipri.jp/card/img/special/OTOY-034_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OTOY-034_U.webp"
+    },
+    {
+      "Id": 1565,
+      "ChapterId": "special",
+      "SealId": "OTOY-033",
+      "Coordinate": "すきすきハートバズリウム",
+      "CharacterId": 26,
+      "SongId": 78,
+      "Image1Url": "https://aipri.jp/card/img/special/OTOY-033_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OTOY-033_U.webp"
+    },
+    {
+      "Id": 1566,
+      "ChapterId": "special",
+      "SealId": "OTOY-032",
+      "Coordinate": "パティシエおねがいホワイト",
+      "CharacterId": 32,
+      "Image1Url": "https://aipri.jp/card/img/special/OTOY-032_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OTOY-032_U.webp"
+    },
+    {
+      "Id": 1567,
+      "ChapterId": "special",
+      "SealId": "OTOY-031",
+      "Coordinate": "パティシエおねがいブルー",
+      "CharacterId": 27,
+      "SongId": 91,
+      "Image1Url": "https://aipri.jp/card/img/special/OTOY-031_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OTOY-031_U.webp"
+    },
+    {
+      "Id": 1568,
+      "ChapterId": "special",
+      "SealId": "OTOY-030",
+      "Coordinate": "パティシエおねがいピンク",
+      "CharacterId": 26,
+      "SongId": 90,
+      "Image1Url": "https://aipri.jp/card/img/special/OTOY-030_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OTOY-030_U.webp"
     },
     {
       "Id": 1555,
