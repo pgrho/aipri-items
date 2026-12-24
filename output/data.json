@@ -21424,6 +21424,13 @@
       "Name": "ピュアパレードバズリウムピンク",
       "Group": "モーリーファンタジー",
       "LinkedItemIds": []
+    },
+    {
+      "Id": 9901114,
+      "ChapterId": "special",
+      "Name": "フォーチュアカデミーレッド",
+      "Group": "ぷっちぐみ",
+      "LinkedItemIds": []
     }
   ],
   "CoordinateItems": [
@@ -57348,6 +57355,31 @@
     {
       "Id": 911426,
       "CoordinateId": 9901113,
+      "CategoryId": 5,
+      "ImageUrl": "_generic-4.png"
+    },
+    {
+      "Id": 911427,
+      "CoordinateId": 9901114,
+      "CategoryId": 1,
+      "ImageUrl": "_generic-1.png"
+    },
+    {
+      "Id": 911428,
+      "CoordinateId": 9901114,
+      "CategoryId": 3,
+      "ImageUrl": "_generic-2.png",
+      "IsSet": true
+    },
+    {
+      "Id": 911429,
+      "CoordinateId": 9901114,
+      "CategoryId": 4,
+      "ImageUrl": "_generic-3.png"
+    },
+    {
+      "Id": 911430,
+      "CoordinateId": 9901114,
       "CategoryId": 5,
       "ImageUrl": "_generic-4.png"
     }
