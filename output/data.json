@@ -18530,6 +18530,19 @@
       "LinkedItemIds": []
     },
     {
+      "Id": 1310,
+      "ChapterId": "oa5",
+      "Star": 4,
+      "Name": "とんがりぼうしまほうつかいネイビー",
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/OA5-232.webp",
+      "ThumbnailUrl": "https://aipri.jp/verse/item/img/oa5/OA5-232_thumb.webp",
+      "Group": "ふゆやすみジュエル",
+      "Kind": "ふゆやすみジュエル",
+      "Start": "2026-12-28",
+      "End": "2027-01-13",
+      "LinkedItemIds": []
+    },
+    {
       "Id": 1308,
       "ChapterId": "oa5",
       "Star": 4,
@@ -49704,6 +49717,39 @@
       "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID33972.webp"
     },
     {
+      "Id": 34044,
+      "CoordinateId": 1310,
+      "SealId": "OA5-232",
+      "CategoryId": 1,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34044.webp"
+    },
+    {
+      "Id": 34045,
+      "CoordinateId": 1310,
+      "SealId": "OA5-233",
+      "CategoryId": 3,
+      "Point": 380,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34045.webp",
+      "IsSet": true
+    },
+    {
+      "Id": 34046,
+      "CoordinateId": 1310,
+      "SealId": "OA5-234",
+      "CategoryId": 4,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34046.webp"
+    },
+    {
+      "Id": 34047,
+      "CoordinateId": 1310,
+      "SealId": "OA5-235",
+      "CategoryId": 5,
+      "Point": 400,
+      "ImageUrl": "https://aipri.jp/verse/item/img/oa5/Item_ID34047.webp"
+    },
+    {
       "Id": 41588,
       "CoordinateId": 1308,
       "CategoryId": 2,
@@ -57800,14 +57846,14 @@
       "Id": 52,
       "CategoryId": 7,
       "Name": "スプリングミックス",
-      "Description": "スプリングツアー2024",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Eyecolor_0012.webp"
     },
     {
       "Id": 53,
       "CategoryId": 7,
       "Name": "まつりアイ",
-      "Description": "ドリーム「プリマジスタ」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Eyecolor_0009.webp"
     },
     {
@@ -57842,7 +57888,7 @@
       "Id": 58,
       "CategoryId": 9,
       "Name": "プリズムストーンデコ",
-      "Description": "ドリーム「オーロラプリズムスタァ」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Decoration_0003.webp"
     },
     {
@@ -58122,7 +58168,7 @@
       "Id": 98,
       "CategoryId": 9,
       "Name": "プリパラデコ",
-      "Description": "ドリーム「かしこまプリパラアイドル」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Decoration_0009.webp"
     },
     {
@@ -58423,7 +58469,7 @@
       "Id": 141,
       "CategoryId": 11,
       "Name": "ファララティアラ",
-      "Description": "ドリーム「ときのせいれいファララ」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Onepoint_0006.webp"
     },
     {
@@ -58570,7 +58616,7 @@
       "Id": 162,
       "CategoryId": 4,
       "Name": "ロングカーテン",
-      "Description": "オータムツアー2024",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Fronthair_0014.webp"
     },
     {
@@ -58640,7 +58686,7 @@
       "Id": 172,
       "CategoryId": 10,
       "Name": "キラッCHUメイク",
-      "Description": "ドリーム「やってみたプリ☆チャンアイドル」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Make_0015.webp"
     },
     {
@@ -58899,7 +58945,7 @@
       "Id": 209,
       "CategoryId": 9,
       "Name": "プリズミースターデコ",
-      "Description": "ドリーム「Prizmmy☆」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Decoration_0028.webp"
     },
     {
@@ -58962,7 +59008,7 @@
       "Id": 221,
       "CategoryId": 10,
       "Name": "バーチャルワールド",
-      "Description": "ひみつのミラクルツアー2025",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Make_0024.webp"
     },
     {
@@ -59053,7 +59099,7 @@
       "Id": 234,
       "CategoryId": 6,
       "Name": "なるピンク",
-      "Description": "リング1だんレインボーライブ",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Haircolor_0051.webp"
     },
     {
@@ -59200,7 +59246,7 @@
       "Id": 255,
       "CategoryId": 5,
       "Name": "タマキみつあみ",
-      "Description": "まいつきもらおうマイキャラパーツ！",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Backhair_1037.webp"
     },
     {
@@ -59445,7 +59491,7 @@
       "Id": 290,
       "CategoryId": 11,
       "Name": "ぷにぷにあしあとピンク",
-      "Description": "ドリーム「ひまりのアニマルドリーム」",
+      "Description": "ふゆやすみキャンペーン",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Onepoint_0014.webp"
     },
     {
@@ -60812,6 +60858,27 @@
       "Name": "ツインスターブルー",
       "Description": "おねがい5だんマイキャラライブ",
       "ImageUrl": "https://aipri.jp/verse/parts/img/Make_0057.webp"
+    },
+    {
+      "Id": 486,
+      "CategoryId": 5,
+      "Name": "ピュアウェーブポニー",
+      "Description": "ふゆやすみキャンペーン",
+      "ImageUrl": "https://aipri.jp/verse/parts/img/Backhair_0034.webp"
+    },
+    {
+      "Id": 487,
+      "CategoryId": 6,
+      "Name": "ドルフィンブルー",
+      "Description": "ふゆやすみキャンペーン",
+      "ImageUrl": "https://aipri.jp/verse/parts/img/Haircolor_0091.webp"
+    },
+    {
+      "Id": 488,
+      "CategoryId": 7,
+      "Name": "プリズムサファイア",
+      "Description": "ふゆやすみキャンペーン",
+      "ImageUrl": "https://aipri.jp/verse/parts/img/Eyecolor_0114.webp"
     }
   ],
   "HimitsuChapters": [
@@ -81172,6 +81239,36 @@
       "SongId": 1,
       "Point": 680,
       "Image1Url": "https://aipri.jp/himitsu/card/img/special/TOY-000_O.webp"
+    },
+    {
+      "Id": 1569,
+      "ChapterId": "special",
+      "SealId": "OP-155",
+      "Coordinate": "フォーチュアカデミーレッド",
+      "CharacterId": 32,
+      "SongId": 94,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-155_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-155_U.webp"
+    },
+    {
+      "Id": 1570,
+      "ChapterId": "special",
+      "SealId": "OP-154",
+      "Coordinate": "デザートフェスクッキークリーム",
+      "CharacterId": 32,
+      "SongId": 92,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-154_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-154_U.webp"
+    },
+    {
+      "Id": 1571,
+      "ChapterId": "special",
+      "SealId": "OP-153",
+      "Coordinate": "デザートフェスチョコミント",
+      "CharacterId": 26,
+      "SongId": 90,
+      "Image1Url": "https://aipri.jp/card/img/special/OP-153_O.webp",
+      "Image2Url": "https://aipri.jp/card/img/special/OP-153_U.webp"
     },
     {
       "Id": 1556,
